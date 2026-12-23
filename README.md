@@ -44,5 +44,5 @@ La pregunta central es: ¿por qué un cliente me va a elegir a mí y no a otro? 
 
 ## Relacionados
 
-- Versión en Unity 6: rama `Empren/Tema-6` de `Epic-Repository` (privado).
-- Anterior: [Epic-Tema5](https://github.com/Epic-Wonder-Lab/Epic-Tema5). Siguiente: `Tema-7` (privado).
+- Versión en Unity 6: rama [`Empren/Tema-6`](https://github.com/Epic-Wonder-Lab/Epic-Repository/tree/Empren/Tema-6) de [Epic-Repository](https://github.com/Epic-Wonder-Lab/Epic-Repository) (privado).
+- Anterior: [Epic-Tema5](https://github.com/Epic-Wonder-Lab/Epic-Tema5). Siguiente: [Tema-7](https://github.com/Epic-Wonder-Lab/Tema-7) (privado).
